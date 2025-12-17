@@ -1,0 +1,49 @@
+body {
+    background: #f5faff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.flower {
+    position: relative;
+    width: 150px;
+    height: 150px;
+    animation: rotateFlower 6s linear infinite;
+}
+
+.petal {
+    width: 60px;
+    height: 120px;
+    background: pink;
+    border-radius: 60px 60px 0 0;
+    position: absolute;
+    top: 15px;
+    left: 45px;
+    transform-origin: bottom center;
+    opacity: 0.9;
+}
+
+/* Each petal rotated around center */
+.p1 { transform: rotate(0deg); }
+.p2 { transform: rotate(90deg); }
+.p3 { transform: rotate(180deg); }
+.p4 { transform: rotate(270deg); }
+
+.center {
+    width: 60px;
+    height: 60px;
+    background: yellow;
+    border-radius: 50%;
+    position: absolute;
+    top: 45px;
+    left: 45px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+/* Animation */
+@keyframes rotateFlower {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
